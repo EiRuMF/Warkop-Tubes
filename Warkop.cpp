@@ -11,7 +11,7 @@ adrHari createElmHari(string tanggal) {
     P->info.jumlahTransaksi = 0;
     P->firstPesanan = NULL;
     P->next = NULL;
-    return P;+
+    return P;
 }
 
 void insertLastHari(BukuKas &L, adrHari P) {
@@ -129,7 +129,7 @@ adrPesanan findPesanan(BukuKas L, string kodeNota) {
 static string hurufKecil(string s) {
     for (int i = 0; i < (int)s.length(); i++) {
         if (s[i] >= 'A' && s[i] <= 'Z') {
-            s[i] = s[i] + 32;   // selisih huruf besar dan kecil di ASCII
+            s[i] = s[i] + 32;
         }
     }
     return s;

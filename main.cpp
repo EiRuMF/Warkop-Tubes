@@ -21,7 +21,7 @@ int inputAngka(string pesan) {
     }
 }
 
-// menampilkan daftar hari lalu meminta salah satunya
+
 adrHari pilihHari(BukuKas L) {
     if (L.first == NULL) {
         cout << "Belum ada tanggal. Tambah tanggal dulu (menu 1)." << endl;
